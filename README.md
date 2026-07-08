@@ -4,7 +4,7 @@ Automated pipe reverse engineering workflow for Autodesk Fusion 360. Reduces man
 
 ## Overview
 
-**PipeAutomation** is a Fusion 360 Python add-in developed at **LRT Innovation Labs** that automates the pipe reverse engineering process.
+**PipeAutomation** is a Fusion 360 Python add-in developed at **My 2026 Summer Intership** that automates the pipe reverse engineering process.
 
 ## Key Features
 
@@ -34,9 +34,6 @@ Automated pipe reverse engineering workflow for Autodesk Fusion 360. Reduces man
 
 ## Author
 
-**Aziz Moualhi** — LRT Innovation Labs  
-INSAT (Instrumentation and Industrial Maintenance, 4th Year)
+**Aziz Moualhi** —   INSAT (Instrumentation and Industrial Maintenance, 4th Year)
 
-## Supervisor
 
-**Adel Ayari** — LRT Innovation Labs, Tunis
